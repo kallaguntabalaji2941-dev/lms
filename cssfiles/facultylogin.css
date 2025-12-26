@@ -1,0 +1,84 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color:silver;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100%;
+}
+.Munna{
+    display:flex;
+    width:80%;
+    background:beige;
+    border-radius:15px;
+   box-shadow: 10px 8px 12px;
+   margin-top:6rem;
+   height:40rem;
+   
+}
+.prabu{
+    flex:1;
+    background-color:red;
+    justify-content: center;
+    transition:background-color 1s ease-in-out;
+    position: relative;
+    align-items: center;
+    display: flex;
+
+}
+.prabu img{
+    width:50%;
+    
+}
+.kushal{
+    flex:1;
+    padding:40px ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:30px;
+
+}
+.kushal input{
+    width:100%;
+    padding: 10px;
+    margin:10px;
+    border-radius:6px;
+    border:1px solid #000;
+    font-size:15px;
+}
+.kushal button{
+    background-color: silver;
+    color: #000;
+    border:none;
+    padding:8px 16px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:background 0.3ease;
+    font-weight:bold ;
+    width:100%;
+}
+.kushal button:hover{
+    background-color: rgb(222, 162, 113);
+
+}
+.sai{
+    width:20px;
+    height:20px;
+    border-radius:10%;
+    cursor:pointer;
+    border:2px solid white;
+}
+.guna{
+  
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    gap: 10px;
+}
+.kushal h1{
+    color: #434040;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}

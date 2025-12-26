@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Thinking Submission</title>
+    <link rel="stylesheet" href="../cssfiles/eng.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Language Skills For Engineering</h1>
+    </div>
+    <div class="section">
+        <nav>
+            <a href="studentpage.html"><button class="Btn-apply">← Back to Courses</button></a>
+            <a href="javascript:logout()"><button class="Btn-apply">Logout</button></a>
+        </nav>
+        <div class="card">
+            <h3>Assignment Submission</h3>
+            <form id="submissionForm">
+                <textarea id="assignmentContent" placeholder="Enter your assignment solution here..." rows="12" required></textarea>
+                <input type="file" id="assignmentFile" accept=".pdf,.doc,.docx,.txt">
+                <div class="status" id="statusMsg"></div>
+                <button type="submit" class="Btn-apply submit-btn">Submit Assignment</button>
+            </form>
+            <div class="previous-submissions" id="previousSubmissions"></div>
+        </div>
+    </div>
+    <div class="footer">
+        <p>© 2025 College Portal. All Rights Reserved</p>
+    </div>
+    <script src="../jsfiles/eng.js"></script>
+</body>
+</html>

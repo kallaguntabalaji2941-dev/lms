@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Assignment Questions</title>
+  <link rel="stylesheet" href="../cssfiles/facultypage.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>ALM – Assignment Questions</h1>
+</div>
+
+<div class="section">
+  <div class="card">
+    <h3>Question Paper (PDF)</h3>
+
+    <iframe 
+      src="../pdfs/alm-questions.pdf"
+      width="100%"
+      height="600px"
+      style="border:1px solid #ccc;">
+    </iframe>
+
+    <br><br>
+
+    <button class="Btn-apply" onclick="goBack()">
+      Back to Submissions
+    </button>
+  </div>
+</div>
+
+<div class="footer">
+  <p>© 2025 College Portal</p>
+</div>
+
+<script>
+function goBack() {
+    window.location.href = "alm-submissions.html";
+}
+</script>
+
+</body>
+</html>

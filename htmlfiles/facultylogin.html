@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link type="text/css" rel="stylesheet" href="../cssfiles/studentlogin.css">
+</head>
+<body>
+    
+    
+    <div class="Munna">
+       
+    <div class="prabu" id="prabu">
+        <img src="https://upload.wikimedia.org/wikipedia/en/7/78/KL_University_logo.svg" alt="KL jobportal">
+         <div class="guna">
+        <div class="sai" style=background-color:#0918e6 onclick="harsha('#0918e6')"></div>
+        <div class="sai" style=background-color:red onclick="harsha('red')"></div>
+        <div class="sai" style=background-color:green onclick="harsha('green')"></div>
+        <div class="sai" style=background-color:wheat onclick="harsha('wheat')"></div>
+    </div>
+</div>
+    
+    <div class="kushal">
+        <h1>FACULTY LOGIN PORTAL</h1>
+        <h2>Enter Your Faculty Credentials</h2>
+        <input type="text" id="username" placeholder="Username">
+<input type="password" id="password" placeholder="Password">
+        
+            <button class="Btn-apply" onclick="login() ">Login</button>
+       
+    </div>
+    </div>
+    </body>
+    <script src="../jsfiles/facultylogin.js">
+        function harsha(color)
+        {
+            document.getElementById('prabu').style.backgroundColor=color;
+        }
+    </script>
+
+
+</html>

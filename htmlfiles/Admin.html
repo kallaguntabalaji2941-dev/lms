@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../cssfiles/admin.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Admin Dashboard</h1>
+
+        <div class="form-section">
+            <h2>Add Student</h2>
+            <input type="text" id="studentName" placeholder="Student Name">
+            <input type="text" id="studentID" placeholder="Student ID">
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <div class="form-section">
+            <h2>Add Faculty</h2>
+            <input type="text" id="facultyName" placeholder="Faculty Name">
+            <input type="text" id="facultyID" placeholder="Faculty ID">
+            <button onclick="addFaculty()">Add Faculty</button>
+        </div>
+
+        <div class="list-section">
+            <h2>Students List</h2>
+            <ul id="studentList"></ul>
+        </div>
+
+        <div class="list-section">
+            <h2>Faculty List</h2>
+            <ul id="facultyList"></ul>
+        </div>
+    </div>
+
+    <script src="../jsfiles/admin.js"></script>
+</body>
+</html>

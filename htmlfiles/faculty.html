@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Assignment Portal</title>
+    <link rel="stylesheet" href="../cssfiles/faculty.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Faculty Assignment Portal</h1>
+        <a href="lms.html" class="nav-link">Home</a>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Create Assignment</h2>
+            <form id="create-assignment-form" class="form-grid">
+                <div class="form-group">
+                    <label for="assignmentTitle">Title</label>
+                    <input type="text" id="assignmentTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="assignmentCourse">Course</label>
+                    <input type="text" id="assignmentCourse" required>
+                </div>
+                <div class="form-group">
+                    <label for="assignmentDeadline">Deadline</label>
+                    <input type="date" id="assignmentDeadline" required>
+                </div>
+                <div class="form-group">
+                    <label for="assignmentMaxMarks">Max Marks</label>
+                    <input type="number" id="assignmentMaxMarks" min="1" required>
+                </div>
+                <button type="submit" class="btn-primary">Create Assignment</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Assignments List</h2>
+            <table class="table" id="assignmentsTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Course</th>
+                        <th>Deadline</th>
+                        <th>Max Marks</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Student Submissions</h2>
+            <table class="table" id="submissionsTable">
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Assignment</th>
+                        <th>Submitted On</th>
+                        <th>Answer</th>
+                        <th>Marks</th>
+                        <th>Feedback</th>
+                        <th>Save</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="faculty.js"></script>
+</body>
+</html>
